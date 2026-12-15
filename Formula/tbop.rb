@@ -1,9 +1,9 @@
 class Tbop < Formula
   desc "Terminal music player for macOS"
   homepage "https://github.com/ezsoft-tech/homebrew-tap"
-  url "https://github.com/ezsoft-tech/homebrew-tap/releases/download/tbop-v0.1.0/tbop-v0.1.0-darwin-arm64.tar.gz"
-  version "0.1.0"
-  sha256 "281c9d5d3a5f554ee2834a25e47be586efe44f13566672433fc585544f01805d"
+  url "https://github.com/ezsoft-tech/homebrew-tap/releases/download/tbop-v0.2.0/tbop-v0.2.0-darwin-arm64.tar.gz"
+  version "0.2.0"
+  sha256 "87833e4c4ff759f90b6114f9293543cdeedfebf7fd25052c84cd5a1d6a491a75"
 
   depends_on arch: :arm64
   depends_on :macos
