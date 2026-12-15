@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">TBop — a musical note with a terminal prompt flag</title>
+  <defs>
+    <linearGradient id="bop" gradientUnits="userSpaceOnUse" x1="12" y1="52" x2="52" y2="12" color-interpolation="sRGB">
+      <stop offset="0" stop-color="#FF4088"/>
+      <stop offset=".5" stop-color="#D840CF"/>
+      <stop offset="1" stop-color="#7946FF"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bop)" d="M32 4h8v45L29 60H10l-5-5v-7l9-9h18Z"/>
+  <path fill="url(#bop)" d="M40 4h6l14 12.5L46 29h-6v-4.5l9.5-8L40 9Z"/>
+</svg>
