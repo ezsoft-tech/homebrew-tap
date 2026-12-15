@@ -12,7 +12,7 @@ Install ezSoft tools with [Homebrew](https://brew.sh/). Homebrew adds this tap a
 
 Play local files and HTTP(S) audio streams from your terminal. Mix both in a playlist and switch tracks with the keyboard.
 
-[TBop v0.2.0](https://github.com/ezsoft-tech/homebrew-tap/releases/tag/tbop-v0.2.0) adds a new startup screen and scrolls long track names so you can read the full title.
+[TBop v0.2.1](https://github.com/ezsoft-tech/homebrew-tap/releases/tag/tbop-v0.2.1) adds a new startup screen and scrolls long track names so you can read the full title.
 
 ### Install and play
 
